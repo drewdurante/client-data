@@ -1,0 +1,9 @@
+client_id,starting_weight,current_weight,weeks_active,adherence_percent,avg_calories,checkins_per_month
+client_1,225,206,20,83,2300,4
+client_2,190,185,6,12,2300,1
+client_3,194,183,8,68,2100,3
+client_4,261,250,4,62,2150,4
+client_5,160,138,44,78,1450,4
+client_6,170,163,10,23,2300,1
+client_7,158,150,12,89,2250,3
+client_8,135,132,50,21,2400,3
