@@ -1,0 +1,26 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+data = {
+    "client_id": ["client_1","client_2","client_3","client_4","client_5","client_6","client_7","client_8"],
+    "starting_weight": [225,190,194,261,160,170,158,135],
+    "current_weight": [206,185,183,250,138,163,150,132],
+    "weeks_active": [20,6,8,4,44,10,12,50],
+    "adherence_percent": [83,40,68,62,78,23,89,45],
+    "avg_calories": [2300,2300,2100,2150,1450,2300,2250,2400],
+    "checkins_per_month": [4,1,3,4,4,1,3,3]
+}
+
+df = pd.DataFrame(data)
+
+df
+df['weight_lost'] = df['starting_weight'] - df['current_weight']
+print("Average weight lost:", df['weight_lost'].mean())
+print("Average adherence:", df['adherence_percent'].mean())
+print("Average weeks active:", df['weeks_active'].mean())
+print(df[['adherence_percent', 'weight_lost']].corr())
+print(df[['checkins_per_month', 'weight_lost']].corr())
+plt.scatter(df['adherence_percent'], df['weight_lost'])
+plt.xlabel("Adherence %")
+plt.ylabel("Weight Lost")
+plt.title("Adherence vs Weight Loss")
+plt.show()
